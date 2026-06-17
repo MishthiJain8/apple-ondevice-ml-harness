@@ -1,0 +1,5 @@
+numpy>=1.24
+psutil>=5.9
+# Optional later:
+# scikit-learn>=1.3
+# coremltools>=7.0
